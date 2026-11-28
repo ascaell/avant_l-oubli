@@ -190,3 +190,17 @@ avant-l-oubli/
 - `DECISIONS.md` → décisions prises
 - `IDEAS.md` → boîte à idées
 - `TODO.md` → checklist MUST / SHOULD / COULD
+## 🤝 Contribuer
+
+Les contributions sont les bienvenues.
+
+1. Forke le dépôt et crée une branche : `feature/ma-fonctionnalite`.
+2. Respecte la règle du projet : MUST d'abord, SHOULD ensuite, COULD en dernier.
+3. Teste en local (`python -m http.server 8000`) avant de pousser.
+4. Ouvre une pull request avec une description claire. Chaque PR est relue avant fusion.
+
+Le workflow détaillé est dans `TEAM_WORKFLOW.md`.
+
+## 📄 Licence
+
+Projet sous licence MIT, voir le fichier `LICENSE`.
